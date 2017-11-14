@@ -4,3 +4,7 @@ Should I wiki here or at my old site?  For now see my doc at [Python_Smart_Termi
 
 
 Think I may leave this for others, can any of you edit it?  Leave info here, blog you experience.
+
+***
+
+How about a new page:  [[PythonTerminalNew]]
