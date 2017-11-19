@@ -3,7 +3,7 @@ Welcome to the python_smart_terminal wiki!
 Status:  believes this works on windows, linux, raspberry pi, mac.
          now python 3.6 
 
-          For now lots of doc at [Python_Smart_Terminal](http://www.opencircuits.com/Python_Smart_Terminal)
+          For now lots of doc at [http://www.opencircuits.com/Python_Smart_Terminal Python_Smart_Terminal]
 
 
 Think I may leave this for others, can any of you edit it?  Leave info here, blog you experience.
